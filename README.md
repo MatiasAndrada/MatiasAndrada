@@ -34,8 +34,8 @@ Marketplace de movilidad y turismo (PWA): vehículos, viajes y excursiones.
 | Proyecto | Qué es | Stack |
 | --- | --- | --- |
 | [Project Admin](https://github.com/MatiasAndrada/nextjs-adminProject) · [demo](https://projectadmin.vercel.app) | Gestión colaborativa de proyectos y tareas, con grupos y asignación entre usuarios | Next.js, TypeScript, Prisma, Auth.js |
-| [Store POS SaaS](https://github.com/MatiasAndrada/store-POS-SaaS) | Punto de venta para comercios: inventario, ventas, clientes y reportes | Next.js, TypeScript, Prisma, Zustand |
-| [SpaceXMirror](https://github.com/MatiasAndrada/spaceXmirror) · [demo](https://spacexmirror-bq3.pages.dev) | Explorador de datos de SpaceX con paginación, filtros y galería | Astro, React, TailwindCSS |
+| [Store POS SaaS](https://github.com/MatiasAndrada/store-POS-SaaS) | Punto de venta para comercios, en desarrollo: autenticación completa y modelo de datos multi-tienda | Next.js, TypeScript, Prisma, Zustand |
+| [SpaceXMirror](https://github.com/MatiasAndrada/spaceXmirror) · [demo](https://spacexmirror-bq3.pages.dev) | Explorador estático de lanzamientos, cohetes, cores y cápsulas de SpaceX, con galería | Astro, React, TailwindCSS |
 | [PlayMovie](https://github.com/MatiasAndrada/playMovie) · [demo](https://playmovie-web.pages.dev) | Buscador de películas con favoritos y autenticación | React, Redux Toolkit, Firebase |
 
 ## Tecnologías
