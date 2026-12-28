@@ -1,6 +1,6 @@
 # Matías Andrada
 
-**Desarrollador Full Stack** · React, Next.js, Node.js, TypeScript y PostgreSQL
+**Desarrollador Full Stack** · React, Next.js, Node.js, TypeScript y PostgreSQL<br>
 📍 Villa María, Córdoba, Argentina · Remoto
 
 Llevo productos a producción de punta a punta: del modelo de datos al deploy. Hoy soy el único desarrollador de [Nubotik](https://www.nubotik.com), un SaaS que usan más de 20 comercios.
